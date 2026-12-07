@@ -1,0 +1,161 @@
+@charset "UTF-8";
+
+* {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body { 
+    display: grid;
+    grid-template-columns: 60px 1fr;
+    min-height: 100vh;
+}
+
+header { 
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    justify-content: flex-start;
+    align-items: center;
+    margin-top: 30px;
+}
+
+
+#logo { 
+    display: flex;
+    margin-bottom: 50px;
+
+}
+
+#menu { 
+    display: flex;
+    gap: 30px;
+    writing-mode: vertical-lr;
+}
+
+#menu > a { 
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+}
+
+main { 
+    display: flex;
+    flex-direction: column;
+    margin-top: 30px;
+}
+
+.redessociais { 
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+#resume { 
+    width: 100px;
+    height: 35px;
+    margin-right: 20px;
+}
+
+#apresentacao { 
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: 105px;
+    margin-right: 25px;
+    gap: 30px;
+}
+
+#apresentacao > h1 { 
+    font-size: 46px;
+}
+
+#apresentacao > p { 
+    font-size: 18px;
+}
+
+#btcontact { 
+    width: 100px;
+    height: 35px;
+}
+
+#about { 
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: 230px;
+    margin-right: 25px;
+    gap: 30px; 
+}
+
+#about > h1 { 
+    font-size: 46px;
+}
+
+#thisthiago { 
+    background-color: lightgray;
+    font-size: 23px;
+    border: 1px solid lightgrey;
+    border-radius: 8px;
+}
+
+#thisthiago > h2 { 
+    text-align: center;
+}
+
+#about > p { 
+    line-height: 30px;
+}
+
+#mylinks { 
+    display: flex;
+    gap: 15px;
+}
+
+#about > h4 { 
+    font-size: 22px;
+}
+
+.useatwork { 
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-items: center;
+    margin-right: 25px;
+    gap: 20px;
+}
+
+.useatwork > p {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black;
+    border-radius: 30px;
+    height: 40px;
+    width: auto;
+    min-width: 55px;
+    padding: 10px;
+}
+
+#projects { 
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: 230px;
+    margin-right: 25px;
+    gap: 30px; 
+}
+
+#projects > h1 { 
+    font-size: 46px;
+}
+
+#ecommerce { 
+    border: 1px solid black;
+    font-size: 18px;
+}
