@@ -127,7 +127,7 @@ main {
     justify-content: flex-start;
     align-items: center;
     margin-right: 25px;
-    gap: 20px;
+    gap: 12px;
 }
 
 .useatwork > p {
@@ -140,6 +140,7 @@ main {
     width: auto;
     min-width: 55px;
     padding: 10px;
+    font-size: 18px;
 }
 
 #projects { 
@@ -155,7 +156,97 @@ main {
     font-size: 46px;
 }
 
-#ecommerce { 
+.cardsprojeto {
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
     border: 1px solid black;
     font-size: 18px;
+    line-height: 25px;
+}
+
+.discricao { 
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+.discricao > h3 { 
+    padding: 10px;
+}
+
+.cardsprojeto > p > a { 
+    text-decoration: none;
+    color: black;
+}
+
+#experience { 
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: 230px;
+    margin-right: 25px;
+    gap: 15px; 
+}
+
+#experience > h1 { 
+    font-size: 40px;
+}
+
+#socialswirl { 
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    gap: 115px;
+}
+
+#socialswirl > p { 
+    font-size: 13px;
+}
+
+#usefinal { 
+    gap: 8px;
+}
+
+#usefinal > p {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black;
+    border-radius: 30px;
+    height: 22px;
+    width: auto;
+    min-width: 45px;
+    padding: 10px;
+    font-size: 14px;
+}
+
+.linha-tela {
+  border: none;
+  height: 1px; /* Espessura da linha */
+  background-color: black;
+  margin-top: 40px; /* Espaçamento acima e abaixo */margin-bottom: 40px;
+  margin-right: 25px;
+}
+
+#contact { 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-right: 25px;
+    margin-bottom: 250px;
+    gap: 20px;
+}
+
+#contact > h1 { 
+    font-size: 40px;
+}
+
+#contact > p { 
+    text-align: center;
 }
