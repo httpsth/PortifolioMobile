@@ -1,12 +1,20 @@
 @charset "UTF-8";
 
-@import url('https://fonts.googleapis.com/css2?family=Lilita+One&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Assistant:wght@200..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Ramabhadra&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+@font-face {
+    font-family: 'CodePro';
+    src: url('./fonts/code-pro-black-lc.otf') format('opentype');
+    font-weight: 900;
+    font-style: normal;
+}
 
 * {
-    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
     box-sizing: border-box;
     margin: 0;
     padding: 0;
+    color: white;
+    background-color: rgb(10, 10, 10);
 }
 
 body { 
@@ -15,41 +23,52 @@ body {
     min-height: 100vh;
 }
 
-header { 
+header {
+    font-family: 'Poppins', sans-serif;
     display: flex;
     flex-direction: column;
     align-content: center;
     justify-content: flex-start;
     align-items: center;
-    margin-top: 30px;
+    background-color: black;
+    padding-top: 30px;
 }
 
 
 #logo { 
     display: flex;
     margin-bottom: 50px;
-
 }
 
 #menu { 
+    background-color: black;
     display: flex;
     gap: 30px;
     writing-mode: vertical-lr;
 }
 
-#menu > a { 
+#menu > a {
+    background-color:black;
     text-decoration: none;
-    color: black;
     font-size: 18px;
 }
 
+#menu > a > p { 
+    background-color: black;
+    color: lightgray;
+    font-family: 'Poppins', sans-serif;
+    font-size: 17px;
+}
 main { 
     display: flex;
     flex-direction: column;
-    margin-top: 30px;
+    padding-top: 30px;
+    padding-left: 10px;
+    padding-right: 25px;
 }
 
-.redessociais { 
+.redessociais {
+    background-color: rgb(10, 10, 10);
     display: flex;
     flex-direction: row;
     flex-wrap: nowrap;
@@ -57,70 +76,107 @@ main {
     align-items: flex-start;
 }
 
+
 #resume { 
     width: 100px;
-    height: 35px;
+    height: 40px;
     margin-right: 20px;
+    color: #00ff88;
+    border: 1px solid #00ff88;
 }
 
 #apresentacao { 
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    margin-top: 105px;
+    margin-top: 95px;
     margin-right: 25px;
     gap: 30px;
 }
 
 #apresentacao > h1 {
-    font-family: 'Lilita One', sans-serif; 
-    font-size: 50px;
+    font-family: 'CodePro', sans-serif;
+    font-size: 5vmax;
+    font-weight: 900;
+    line-height: 1.5;
+}
+
+#apresentacao > h2 { 
+    font-family: 'Poppins', sans-serif;
 }
 
 #apresentacao > p { 
-    font-size: 18px;
+    color: lightgray;    
+    font-family: 'Poppins', sans-serif;
+    font-style: italic;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+.highlight {
+    color: #00ff88;
+    font-weight: 900;
 }
 
 #btcontact { 
     width: 100px;
     height: 35px;
+    color: #00ff88;
+    border: 1px solid #00ff88;
 }
 
 #about { 
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    margin-top: 230px;
+    margin-top: 198px;
     margin-right: 25px;
     gap: 30px; 
 }
 
 #about > h1 { 
-    font-size: 46px;
+    font-family: 'CodePro', sans-serif;
+    font-size: 6vmax;
+    font-weight: 900;
+    line-height: 1.5;
 }
 
+
 #thisthiago { 
-    background-color: lightgray;
     font-size: 23px;
-    border: 1px solid lightgrey;
+    border: 1px solid lightgray;
     border-radius: 8px;
 }
 
 #thisthiago > h2 { 
+    font-family: 'CodePro', sans-serif;
+    font-weight: 900;
     text-align: center;
+    background-color: lightgray;
 }
 
+#tsp { 
+    background-color: lightgray;
+    color: #00ff88;
+}
+
+
 #about > p { 
-    line-height: 30px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    line-height: 29px;
 }
 
 #mylinks { 
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px;
     display: flex;
     gap: 15px;
 }
 
 #about > h4 { 
-    font-size: 22px;
+    font-family: 'CodePro', sans-serif;
+    font-size: 20px;
 }
 
 .useatwork { 
@@ -129,48 +185,56 @@ main {
     flex-wrap: wrap;
     justify-content: flex-start;
     align-items: center;
-    margin-right: 25px;
-    gap: 12px;
+    gap: 8px;
 }
 
 .useatwork > p {
+    font-family: 'Poppins', sans-serif;
     display: flex;
     justify-content: center;
     align-items: center;
     border: 1px solid black;
     border-radius: 30px;
-    height: 40px;
+    height: 35px;
     width: auto;
     min-width: 55px;
     padding: 10px;
-    font-size: 18px;
+    font-size: 16px;
 }
 
-#projects { 
+#projects {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    margin-top: 230px;
+    margin-top: 100px;
     margin-right: 25px;
     gap: 30px; 
 }
 
 #projects > h1 { 
-    font-size: 46px;
+    font-family: 'CodePro', sans-serif;
+    font-size: 6vmax;
+    font-weight: 900;
+    line-height: 1.5;
 }
 
 .cardsprojeto {
+    background-color: rgb(48, 48, 48);
     height: 500px;
     display: flex;
     flex-direction: column;
     justify-content: space-evenly;
     align-items: center;
-    border: 1px solid black;
+    border: 1px solid red;
+    border-radius: 8px;
     font-size: 18px;
     line-height: 25px;
 }
 
-.discricao { 
+.discricao {
+    background-color: rgb(48, 48, 48);
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
     display: flex;
     flex-direction: column;
     align-content: center;
@@ -178,13 +242,31 @@ main {
     padding: 10px;
 }
 
-.discricao > h3 { 
+.cardsprojeto > img { 
+    background-color: rgb(48, 48, 48);
+}
+
+
+
+.discricao > h3 {
+    background-color: rgb(48, 48, 48);
+    font-family: 'CodePro', sans-serif;
+    font-size: 20px;
     padding: 10px;
 }
 
-.cardsprojeto > p > a { 
+.discricao > p { 
+    background-color: rgb(48, 48, 48);
+}
+
+.cardsprojeto > p { 
+    background-color: rgb(48, 48, 48);
+}
+
+.cardsprojeto > p > a {
+    background-color: rgb(48, 48, 48);
     text-decoration: none;
-    color: black;
+    color: #00ff88;
 }
 
 #experience { 
@@ -197,7 +279,9 @@ main {
 }
 
 #experience > h1 { 
-    font-size: 40px;
+    font-family: 'CodePro', sans-serif;
+    font-size: 5vmax;
+    font-weight: 900;
 }
 
 #socialswirl { 
@@ -208,8 +292,24 @@ main {
     gap: 115px;
 }
 
-#socialswirl > p { 
+#socialswirl > h3 { 
+    font-family: 'CodePro', sans-serif;
+    font-size: 18px;
+}
+
+#socialswirl > p {
+    font-family: 'Poppins', sans-serif;
     font-size: 13px;
+}
+
+#experience > h3 { 
+    font-family: 'CodePro', sans-serif;
+    color: #00ff88;
+}
+
+#experience > p { 
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
 }
 
 #usefinal { 
@@ -227,6 +327,7 @@ main {
     min-width: 45px;
     padding: 10px;
     font-size: 14px;
+    background-color: rgb(48, 48, 48);
 }
 
 .linha-tela {
@@ -242,14 +343,18 @@ main {
     flex-direction: column;
     align-items: center;
     margin-right: 25px;
-    margin-bottom: 250px;
+    margin-bottom: 200px;
     gap: 20px;
 }
 
 #contact > h1 { 
-    font-size: 40px;
+    font-family: 'CodePro', sans-serif;
+    font-size: 5vmax;
+    font-weight: 900;
 }
 
 #contact > p { 
+    font-family: 'Poppins', sans-serif;
     text-align: center;
+    font-size: 14px;
 }
