@@ -32,6 +32,9 @@ header {
     align-items: center;
     background-color: black;
     padding-top: 30px;
+    position: sticky;
+    top: 0;
+    height: 100vh;
 }
 
 
@@ -76,6 +79,12 @@ main {
     align-items: flex-start;
 }
 
+.logos { 
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
 
 #resume { 
     width: 125px;
@@ -89,9 +98,9 @@ main {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    margin-top: 95px;
+    margin-top: 75px;
     margin-right: 25px;
-    gap: 30px;
+    gap: 10px;
 }
 
 #apresentacao > h1 {
@@ -124,6 +133,7 @@ main {
     background-color: #0CF287;
     border: 1px solid #0CF287;
     font-size: 16px;
+    margin-top: 10px;
 }
 
 #about { 
@@ -364,14 +374,20 @@ main {
     font-weight: 900;
 }
 
-#contact > p { 
+#contact > p {
     font-family:  sans-serif;
     line-height: 20px;
     font-size: 14px;
     text-align: center;
 }
 
-#contact > p > span { 
-    font-family: sans-serif;
-    font-weight: 400;
+#patchfinal { 
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+path {
+    text-align: center;
+    color: #00ff88;
 }
