@@ -13,7 +13,7 @@
     box-sizing: border-box;
     margin: 0;
     padding: 0;
-    color: #EBECF2;
+    color: #d4d4d4;
     background-color: rgb(10, 10, 10);
 }
 
@@ -25,12 +25,12 @@ body {
 
 header {
     font-family: 'Poppins', sans-serif;
+    background-color: black;
     display: flex;
     flex-direction: column;
     align-content: center;
     justify-content: flex-start;
     align-items: center;
-    background-color: black;
     padding-top: 30px;
     position: sticky;
     top: 0;
@@ -40,7 +40,7 @@ header {
 
 #logo { 
     display: flex;
-    margin-bottom: 50px;
+    margin-bottom: 60px;
 }
 
 #menu { 
@@ -58,16 +58,17 @@ header {
 
 #menu > a > p { 
     background-color: black;
-    color: lightgray;
+    color: #616161;
     font-family: 'Poppins', sans-serif;
     font-size: 17px;
 }
+
 main { 
     display: flex;
     flex-direction: column;
     padding-top: 30px;
-    padding-left: 10px;
-    padding-right: 25px;
+    padding-left: 15px;
+    padding-right: 15px;
 }
 
 .redessociais {
@@ -98,12 +99,13 @@ main {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    margin-top: 75px;
+    margin-top: 85px;
     margin-right: 25px;
-    gap: 10px;
+    gap: 20px;
 }
 
 #apresentacao > h1 {
+    color: rgb(224, 224, 224);
     font-family: 'CodePro', sans-serif;
     font-size: 5vmax;
     font-weight: 900;
@@ -112,10 +114,40 @@ main {
 
 #apresentacao > h2 { 
     font-family: 'Poppins', sans-serif;
+    font-size: 22px;
+}
+
+#apresentacao > h2 > span { 
+    font-family: 'Poppins', sans-serif;
+    font-size: 22px;
+}
+
+#digitando {
+  display: inline-block;    /* fica na mesma linha e aceita width */
+  vertical-align: bottom;   /* alinha com o "I'm a" */
+  font-family: monospace;
+  width: 14ch;
+  white-space: nowrap;
+  overflow: hidden;
+  border-right: 3px solid;
+
+  animation:
+    escrever 4s steps(19) infinite,
+    piscar 0.7s step-end infinite;
+}
+
+@keyframes escrever {
+  from { width: 0; }
+  to   { width: 14ch; }
+}
+
+@keyframes piscar {
+  50% { border-color: transparent; }
 }
 
 #apresentacao > p {    
     font-family: 'Poppins', sans-serif;
+    color: #a7a7a7;
     font-style: italic;
     font-weight: 400;
     line-height: 1.5;
@@ -136,6 +168,11 @@ main {
     margin-top: 10px;
 }
 
+#btcontact > a { 
+    color: black;
+    background-color: #00ff88;
+}
+
 #about { 
     display: flex;
     flex-direction: column;
@@ -145,7 +182,8 @@ main {
     gap: 25px; 
 }
 
-#about > h1 { 
+#about > h1 {
+    color: rgb(224, 224, 224);
     font-family: 'CodePro', sans-serif;
     font-size: 6vmax;
     font-weight: 900;
@@ -153,13 +191,14 @@ main {
 }
 
 
-#thisthiago { 
+#thisthiago {
     font-size: 21px;
     border: 1px solid #222222;
     border-radius: 8px;
 }
 
-#thisthiago > h2 { 
+#thisthiago > h2 {
+    color: rgb(224, 224, 224);
     font-family: 'CodePro', sans-serif;
     font-weight: 900;
     text-align: center;
@@ -197,6 +236,7 @@ main {
 #about > h4 { 
     font-family: 'CodePro', sans-serif;
     font-size: 20px;
+    color: rgb(224, 224, 224);
 }
 
 .useatwork { 
@@ -210,6 +250,7 @@ main {
 
 .useatwork > p {
     background-color: #222222;
+    color: rgb(224, 224, 224);
     font-weight: 600;
     font-family: 'Poppins', sans-serif;
     display: flex;
@@ -234,6 +275,7 @@ main {
 }
 
 #projects > h1 { 
+    color: rgb(224, 224, 224);
     font-family: 'CodePro', sans-serif;
     font-size: 6vmax;
     font-weight: 900;
@@ -272,6 +314,7 @@ main {
 
 .discricao > h3 {
     background-color: #222222;
+    color: white;
     font-family: 'CodePro', sans-serif;
     font-size: 20px;
     padding: 10px;
@@ -293,11 +336,11 @@ main {
     flex-direction: column;
     align-items: flex-start;
     margin-top: 230px;
-    margin-right: 25px;
     gap: 15px; 
 }
 
-#experience > h1 { 
+#experience > h1 {
+    color: rgb(224, 224, 224);
     font-family: 'CodePro', sans-serif;
     font-size: 4.3vmax;
     font-weight: 900;
@@ -308,10 +351,14 @@ main {
     flex-direction: row;
     align-items: center;
     justify-content: space-around;
-    gap: 115px;
+    gap: 80px;
+    margin-top: 30px;
+    padding-left: 15px;
 }
 
 #socialswirl > h3 { 
+    flex-wrap: nowrap;
+    color: rgb(224, 224, 224);
     font-family: 'CodePro', sans-serif;
     font-size: 18px;
 }
@@ -324,16 +371,19 @@ main {
 #experience > h3 { 
     font-family: 'CodePro', sans-serif;
     color: #00ff88;
+    padding-left: 15px;
 }
 
 #experience > p { 
     font-family: sans-serif;
     line-height: 20px;
     font-size: 14px;
+    padding-left: 15px;
 }
 
 #usefinal { 
     gap: 8px;
+    padding-left: 15px;
 }
 
 #usefinal > p {
@@ -352,11 +402,12 @@ main {
 
 .linha-tela {
   border: none;
-  height: 1px;
+  height: 2px;
   background-color: #222222;
   margin-top: 40px;
   margin-bottom: 40px;
   margin-right: 25px;
+  margin-left: 15px;
 }
 
 #contact { 
@@ -368,9 +419,10 @@ main {
     gap: 20px;
 }
 
-#contact > h1 { 
+#contact > h1 {
+    color: rgb(224, 224, 224);
     font-family: 'CodePro', sans-serif;
-    font-size: 5vmax;
+    font-size: 4.5vmax;
     font-weight: 900;
 }
 
@@ -381,7 +433,8 @@ main {
     text-align: center;
 }
 
-#patchfinal { 
+#patchfinal {
+    color: white;
     display: flex;
     align-items: center;
     gap: 5px;
