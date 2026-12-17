@@ -10,7 +10,9 @@
 }
 
 html {
-    background: linear-gradient(to right, black 60px, rgb(10, 10, 10) 60px);
+    background-color: rgb(10, 10, 10);   /* cor que faltava */
+    background-image: linear-gradient(to right, black 60px, rgb(10, 10, 10) 60px);
+    color-scheme: dark;                  /* avisa o navegador que o site é escuro */
 }
 
 * {
