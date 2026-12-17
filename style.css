@@ -23,11 +23,12 @@ html {
     background-color: rgb(10, 10, 10);
 }
 
-body { 
-    background: transparent;
+body {
+    background-color: rgb(10, 10, 10);   /* era transparent */
     display: grid;
     grid-template-columns: 60px 1fr;
     min-height: 100vh;
+    min-height: 100dvh;
 }
 
 
