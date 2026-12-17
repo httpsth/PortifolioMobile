@@ -24,7 +24,8 @@ html {
 }
 
 body {
-    background-color: rgb(10, 10, 10);   /* era transparent */
+    background-color: rgb(10, 10, 10);
+    background-image: linear-gradient(to right, black 60px, rgb(10, 10, 10) 60px);
     display: grid;
     grid-template-columns: 60px 1fr;
     min-height: 100vh;
