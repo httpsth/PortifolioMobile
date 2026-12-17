@@ -23,18 +23,20 @@ body {
     min-height: 100vh;
 }
 
+
 header {
     font-family: 'Poppins', sans-serif;
     background-color: black;
     display: flex;
     flex-direction: column;
-    align-content: center;
-    justify-content: flex-start;
     align-items: center;
     padding-top: 30px;
     position: sticky;
     top: 0;
-    height: 100vh;
+    height: 100vh;            /* reserva */
+    height: 100dvh;           /* altura visível */
+    box-sizing: border-box;
+    overflow-y: auto;
 }
 
 
@@ -100,7 +102,6 @@ main {
     flex-direction: column;
     align-items: flex-start;
     margin-top: 85px;
-    margin-right: 25px;
     gap: 20px;
 }
 
@@ -123,10 +124,8 @@ main {
 }
 
 #digitando {
-  display: inline-block;    /* fica na mesma linha e aceita width */
-  vertical-align: bottom;   /* alinha com o "I'm a" */
-  font-family: monospace;
-  width: 14ch;
+  display: inline-block;
+  vertical-align: bottom;
   white-space: nowrap;
   overflow: hidden;
   border-right: 3px solid;
@@ -145,9 +144,9 @@ main {
   50% { border-color: transparent; }
 }
 
-#apresentacao > p {    
+#apresentacao > p { 
+    color: #a7a7a7;   
     font-family: 'Poppins', sans-serif;
-    color: #a7a7a7;
     font-style: italic;
     font-weight: 400;
     line-height: 1.5;
@@ -159,18 +158,17 @@ main {
 }
 
 #btcontact { 
-    width: 110px;
-    height: 40px;
-    color: black;
     background-color: #0CF287;
     border: 1px solid #0CF287;
     font-size: 16px;
     margin-top: 10px;
+    width: 110px;
+    height: 40px;
 }
 
 #btcontact > a { 
     color: black;
-    background-color: #00ff88;
+    background-color: #0CF287;
 }
 
 #about { 
@@ -179,7 +177,7 @@ main {
     align-items: flex-start;
     margin-top: 198px;
     margin-right: 25px;
-    gap: 25px; 
+    gap: 30px; 
 }
 
 #about > h1 {
@@ -309,8 +307,6 @@ main {
 .cardsprojeto > img { 
     background-color: #222222;
 }
-
-
 
 .discricao > h3 {
     background-color: #222222;
